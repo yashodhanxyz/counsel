@@ -1,6 +1,4 @@
 import StyleDictionary from "style-dictionary";
-import { promises as fs } from "fs";
-import path from "path";
 
 // ─── Custom transforms ─────────────────────────────────────────────────────
 
@@ -21,6 +19,9 @@ StyleDictionary.registerTransform({
 // ─── Config ────────────────────────────────────────────────────────────────
 
 const sd = new StyleDictionary({
+  log: {
+    warnings: "disabled",
+  },
   source: [
     "src/tokens/src/primitive/**/*.json",
     "src/tokens/src/semantic/**/*.json",
