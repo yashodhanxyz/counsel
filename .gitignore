@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+storybook-static/
+src/tokens/build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor
+.DS_Store
+.idea/
+.vscode/settings.json
+*.swp
+
+# Logs
+*.log
+debug-storybook.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Misc
+.npmrc

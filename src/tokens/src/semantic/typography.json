@@ -1,0 +1,165 @@
+{
+  "text": {
+    "display": {
+      "2xl": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.bold}",
+          "fontSize": "{font.size.6xl}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.tight}"
+        },
+        "$type": "typography",
+        "$description": "Hero / hero display text"
+      },
+      "xl": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.bold}",
+          "fontSize": "{font.size.5xl}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.tight}"
+        },
+        "$type": "typography"
+      },
+      "lg": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.bold}",
+          "fontSize": "{font.size.4xl}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.tight}"
+        },
+        "$type": "typography"
+      },
+      "md": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.bold}",
+          "fontSize": "{font.size.3xl}",
+          "lineHeight": "{font.lineHeight.snug}",
+          "letterSpacing": "{font.letterSpacing.tight}"
+        },
+        "$type": "typography"
+      },
+      "sm": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.bold}",
+          "fontSize": "{font.size.2xl}",
+          "lineHeight": "{font.lineHeight.snug}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      },
+      "xs": {
+        "$value": {
+          "fontFamily": "{font.family.display}",
+          "fontWeight": "{font.weight.semibold}",
+          "fontSize": "{font.size.xl}",
+          "lineHeight": "{font.lineHeight.snug}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      }
+    },
+    "body": {
+      "xl": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.xl}",
+          "lineHeight": "{font.lineHeight.relaxed}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      },
+      "lg": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.lg}",
+          "lineHeight": "{font.lineHeight.relaxed}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      },
+      "md": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.md}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography",
+        "$description": "Default body text"
+      },
+      "sm": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.sm}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      },
+      "xs": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.xs}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "letterSpacing": "{font.letterSpacing.wide}"
+        },
+        "$type": "typography"
+      }
+    },
+    "label": {
+      "lg": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.semibold}",
+          "fontSize": "{font.size.md}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      },
+      "md": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.semibold}",
+          "fontSize": "{font.size.sm}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography",
+        "$description": "Form labels, nav items"
+      },
+      "sm": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontWeight": "{font.weight.medium}",
+          "fontSize": "{font.size.xs}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.wide}"
+        },
+        "$type": "typography"
+      }
+    },
+    "code": {
+      "md": {
+        "$value": {
+          "fontFamily": "{font.family.mono}",
+          "fontWeight": "{font.weight.regular}",
+          "fontSize": "{font.size.sm}",
+          "lineHeight": "{font.lineHeight.relaxed}",
+          "letterSpacing": "{font.letterSpacing.normal}"
+        },
+        "$type": "typography"
+      }
+    }
+  }
+}

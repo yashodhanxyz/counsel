@@ -1,0 +1,81 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Counsel / Introduction" />
+
+# Counsel
+
+**The Order.law Design System**
+
+Counsel is the design system powering Order.law — the operating system for law firms. It provides a foundation of tokens, components, and patterns built for legal professionals who need clarity, density, and reliability in their tools.
+
+---
+
+## Principles
+
+**Clarity over cleverness**
+Every interface decision should reduce cognitive load. Legal work is complex; the tools shouldn't be.
+
+**Density respects expertise**
+Lawyers are power users. Counsel is designed for people who know what they're doing — information-dense layouts are a feature, not a bug.
+
+**Accessibility is non-negotiable**
+Legal professionals include people with disabilities. Every component meets WCAG 2.1 AA as a baseline, not a stretch goal.
+
+**Defaults that scale**
+Components should work beautifully out of the box and flex gracefully as Order.law grows.
+
+**Warm, not cold**
+Legal software is notoriously sterile. Counsel uses a warm, earthy palette — Toast, Just, Sand, Kilimanjaro — because legal work is deeply human.
+
+---
+
+## Stack
+
+| Layer | Tool |
+|---|---|
+| Primitives | Radix UI |
+| Styling | Tailwind CSS v4 + CSS Variables |
+| Token pipeline | Style Dictionary |
+| Showcase | Storybook 8 |
+| Language | React + TypeScript |
+| Build | Vite |
+
+---
+
+## Token Architecture
+
+Counsel uses a three-tier token system:
+
+```
+Primitive tokens   →   raw values (color-toast-500, space-4)
+        ↓
+Semantic tokens    →   purpose-based (color-brand-primary, color-text-default)
+        ↓
+Component tokens   →   component-specific (button-primary-bg)
+```
+
+This means you can re-theme the entire system by changing semantic tokens, without touching a single component.
+
+---
+
+## Brand Palette
+
+| Name | Hex | Role |
+|---|---|---|
+| Toast | `#9E7967` | Primary brand |
+| Just | `#EFD0BC` | Secondary / warm tint |
+| Sand | `#F6F4F3` | Surface / background |
+| Kilimanjaro | `#200C05` | Primary text / dark |
+| Espresso | `#63291E` | Deep accent |
+| Sienna | `#C97D43` | Warm accent |
+
+---
+
+## Typography
+
+- **Display / Headings** — Lora Bold
+- **UI / Body / Labels** — Manrope
+
+---
+
+*Built by Yash · Order.law*

@@ -1,0 +1,50 @@
+{
+  "color": {
+    "bg": {
+      "default":   { "$value": "{color.sand.200}", "$type": "color", "$description": "Page background" },
+      "subtle":    { "$value": "{color.sand.300}", "$type": "color", "$description": "Subtle background, sidebar" },
+      "muted":     { "$value": "{color.sand.400}", "$type": "color", "$description": "Muted, disabled states" },
+      "overlay":   { "$value": "{color.kilimanjaro.900}", "$type": "color", "$description": "Dialog / modal overlay" },
+      "inverted":  { "$value": "{color.kilimanjaro.900}", "$type": "color", "$description": "Inverted surface" }
+    },
+    "surface": {
+      "default":   { "$value": "{color.neutral.0}", "$type": "color", "$description": "Card, panel, input background" },
+      "raised":    { "$value": "{color.sand.50}", "$type": "color", "$description": "Raised surface over default" },
+      "overlay":   { "$value": "{color.neutral.0}", "$type": "color", "$description": "Dropdown, popover surface" },
+      "sunken":    { "$value": "{color.sand.300}", "$type": "color", "$description": "Inset / sunken surface" }
+    },
+    "text": {
+      "default":   { "$value": "{color.kilimanjaro.900}", "$type": "color", "$description": "Primary text" },
+      "subtle":    { "$value": "{color.sand.800}", "$type": "color", "$description": "Secondary / supporting text" },
+      "muted":     { "$value": "{color.sand.600}", "$type": "color", "$description": "Placeholder, disabled text" },
+      "inverted":  { "$value": "{color.sand.200}", "$type": "color", "$description": "Text on dark surfaces" },
+      "link":      { "$value": "{color.toast.600}", "$type": "color", "$description": "Hyperlinks" },
+      "linkHover": { "$value": "{color.toast.800}", "$type": "color", "$description": "Link hover" }
+    },
+    "border": {
+      "default":   { "$value": "{color.sand.400}", "$type": "color", "$description": "Default border" },
+      "subtle":    { "$value": "{color.sand.300}", "$type": "color", "$description": "Subtle dividers" },
+      "strong":    { "$value": "{color.sand.600}", "$type": "color", "$description": "Prominent borders" },
+      "focus":     { "$value": "{color.toast.500}", "$type": "color", "$description": "Focus ring" }
+    },
+    "brand": {
+      "primary":       { "$value": "{color.toast.500}", "$type": "color" },
+      "primaryHover":  { "$value": "{color.toast.600}", "$type": "color" },
+      "primaryActive": { "$value": "{color.toast.700}", "$type": "color" },
+      "primaryMuted":  { "$value": "{color.toast.100}", "$type": "color" },
+      "secondary":     { "$value": "{color.just.300}", "$type": "color" },
+      "accent":        { "$value": "{color.sienna.500}", "$type": "color" }
+    },
+    "status": {
+      "successBg":     { "$value": "{color.success.50}",  "$type": "color" },
+      "successText":   { "$value": "{color.success.700}", "$type": "color" },
+      "successBorder": { "$value": "{color.success.100}", "$type": "color" },
+      "warningBg":     { "$value": "{color.warning.50}",  "$type": "color" },
+      "warningText":   { "$value": "{color.warning.700}", "$type": "color" },
+      "warningBorder": { "$value": "{color.warning.100}", "$type": "color" },
+      "dangerBg":      { "$value": "{color.danger.50}",   "$type": "color" },
+      "dangerText":    { "$value": "{color.danger.700}",  "$type": "color" },
+      "dangerBorder":  { "$value": "{color.danger.100}",  "$type": "color" }
+    }
+  }
+}

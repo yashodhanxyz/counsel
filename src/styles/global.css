@@ -1,0 +1,177 @@
+/* ─── Fonts ─────────────────────────────────────────────────────────────── */
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+/* ─── Tailwind ──────────────────────────────────────────────────────────── */
+@import "tailwindcss";
+
+/* ─── Design Tokens ─────────────────────────────────────────────────────── */
+@import "../tokens/build/tokens.css";
+
+/* ─── Tailwind Theme Extension ──────────────────────────────────────────── */
+@theme {
+  /* Color palette — maps CSS vars to Tailwind utilities */
+  --color-toast-50:  var(--color-toast-50);
+  --color-toast-100: var(--color-toast-100);
+  --color-toast-200: var(--color-toast-200);
+  --color-toast-300: var(--color-toast-300);
+  --color-toast-400: var(--color-toast-400);
+  --color-toast-500: var(--color-toast-500);
+  --color-toast-600: var(--color-toast-600);
+  --color-toast-700: var(--color-toast-700);
+  --color-toast-800: var(--color-toast-800);
+  --color-toast-900: var(--color-toast-900);
+  --color-toast-950: var(--color-toast-950);
+
+  --color-just-50:  var(--color-just-50);
+  --color-just-100: var(--color-just-100);
+  --color-just-200: var(--color-just-200);
+  --color-just-300: var(--color-just-300);
+  --color-just-400: var(--color-just-400);
+  --color-just-500: var(--color-just-500);
+  --color-just-600: var(--color-just-600);
+  --color-just-700: var(--color-just-700);
+  --color-just-800: var(--color-just-800);
+  --color-just-900: var(--color-just-900);
+  --color-just-950: var(--color-just-950);
+
+  --color-sand-50:  var(--color-sand-50);
+  --color-sand-100: var(--color-sand-100);
+  --color-sand-200: var(--color-sand-200);
+  --color-sand-300: var(--color-sand-300);
+  --color-sand-400: var(--color-sand-400);
+  --color-sand-500: var(--color-sand-500);
+  --color-sand-600: var(--color-sand-600);
+  --color-sand-700: var(--color-sand-700);
+  --color-sand-800: var(--color-sand-800);
+  --color-sand-900: var(--color-sand-900);
+  --color-sand-950: var(--color-sand-950);
+
+  --color-espresso-50:  var(--color-espresso-50);
+  --color-espresso-700: var(--color-espresso-700);
+  --color-espresso-900: var(--color-espresso-900);
+
+  --color-sienna-500: var(--color-sienna-500);
+
+  --color-kilimanjaro-900: var(--color-kilimanjaro-900);
+  --color-kilimanjaro-950: var(--color-kilimanjaro-950);
+
+  /* Semantic color aliases */
+  --color-bg:            var(--color-bg-default);
+  --color-bg-subtle:     var(--color-bg-subtle);
+  --color-surface:       var(--color-surface-default);
+  --color-text:          var(--color-text-default);
+  --color-text-subtle:   var(--color-text-subtle);
+  --color-text-muted:    var(--color-text-muted);
+  --color-border:        var(--color-border-default);
+  --color-border-subtle: var(--color-border-subtle);
+  --color-brand:         var(--color-brand-primary);
+
+  /* Font families */
+  --font-display: 'Lora', Georgia, serif;
+  --font-body:    'Manrope', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Border radius */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.375rem;
+  --radius-lg:   0.5rem;
+  --radius-xl:   0.75rem;
+  --radius-2xl:  1rem;
+  --radius-full: 9999px;
+
+  /* Shadows — use kilimanjaro as shadow color for warmth */
+  --shadow-xs:  0 1px 2px 0 rgba(32, 12, 5, 0.05);
+  --shadow-sm:  0 1px 3px 0 rgba(32, 12, 5, 0.10), 0 1px 2px -1px rgba(32, 12, 5, 0.10);
+  --shadow-md:  0 4px 6px -1px rgba(32, 12, 5, 0.10), 0 2px 4px -2px rgba(32, 12, 5, 0.10);
+  --shadow-lg:  0 10px 15px -3px rgba(32, 12, 5, 0.10), 0 4px 6px -4px rgba(32, 12, 5, 0.10);
+  --shadow-xl:  0 20px 25px -5px rgba(32, 12, 5, 0.10), 0 8px 10px -6px rgba(32, 12, 5, 0.10);
+
+  /* Transitions */
+  --duration-fast:   100ms;
+  --duration-normal: 200ms;
+  --duration-slow:   300ms;
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Base Styles ───────────────────────────────────────────────────────── */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: var(--font-body);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg-default, #F6F4F3);
+    color: var(--color-text-default, #200C05);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+  }
+
+  a {
+    color: var(--color-text-link, #8a6455);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  a:hover {
+    color: var(--color-text-linkHover, #5e3f36);
+  }
+
+  code, kbd, pre {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+  }
+
+  /* Focus visible styles */
+  :focus-visible {
+    outline: 2px solid var(--color-border-focus, #9e7967);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: var(--color-toast-200);
+    color: var(--color-kilimanjaro-900);
+  }
+}
+
+/* ─── Counsel Utility Layer ─────────────────────────────────────────────── */
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  /* Smooth transitions for interactive elements */
+  .transition-counsel {
+    transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+    transition-duration: var(--duration-normal);
+    transition-timing-function: var(--ease-out);
+  }
+}
